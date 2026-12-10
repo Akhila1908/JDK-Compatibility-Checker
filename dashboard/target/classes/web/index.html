@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>JVM Health Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>JVM Health Dashboard</h1>
+  <div id="banner" class="banner hidden" role="alert"></div>
+  <div id="status" class="status">Waiting for data...</div>
+  <section class="stats">
+    <div><span class="label">Heap</span><span id="heap">-</span></div>
+    <div><span class="label">Metaspace</span><span id="meta">-</span></div>
+    <div><span class="label">Threads</span><span id="threads">-</span></div>
+    <div><span class="label">Loaded classes</span><span id="classes">-</span></div>
+    <div><span class="label">GC</span><span id="gc">-</span></div>
+  </section>
+  <h2>Heap used (MiB)</h2>
+  <canvas id="heapChart" width="800" height="180"></canvas>
+  <h2>Metaspace used (MiB)</h2>
+  <canvas id="metaChart" width="800" height="180"></canvas>
+  <script src="/app.js"></script>
+</body>
+</html>
